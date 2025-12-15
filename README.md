@@ -1,11 +1,11 @@
 ## Hi, I'm Raj 👋
 
-🎓 BTech CSE (AIML) Student  
+🎓 B.Tech CSE (AI/ML) Student  
 💻 Interested in Web Development, AI & Open Source  
-🚀 Currently learning MERN Stack & GitHub  
+🚀 Currently learning MERN Stack  
 
 ### 🔧 Tech Stack
-- Languages: C++, JavaScript
+- Languages: C++, C , JavaScript
 - Frontend: HTML, CSS, React
 - Tools: Git, GitHub, Linux
 
