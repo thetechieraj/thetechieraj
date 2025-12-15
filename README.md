@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Raj 👋
 
-<!--
-**thetechieraj/thetechieraj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE (AIML) Student  
+💻 Interested in Web Development, AI & Open Source  
+🚀 Currently learning MERN Stack & GitHub  
 
-Here are some ideas to get you started:
+### 🔧 Tech Stack
+- Languages: C++, JavaScript
+- Frontend: HTML, CSS, React
+- Tools: Git, GitHub, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Projects
+- Campus Complaint Management System
+- Food Ordering Website
+
+### 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/thetechieraj/
+- Email: rajvishwakarma.cse@outlook.com
