@@ -15,4 +15,4 @@
 
 ### 📫 Connect with me
 - LinkedIn: www.linkedin.com/in/thetechieraj/
-- Email: rajvishwakarma.cse@outlook.com
+- Email: rajvishwakarma.dev@outlook.com
