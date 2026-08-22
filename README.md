@@ -1,18 +1,33 @@
 ## Hi, I'm Raj 👋
 
-🎓 B.Tech CSE (AI/ML) Student  
-💻 Interested in Web Development, AI & Open Source  
-🚀 Currently learning MERN Stack  
+B.Tech CSE (AI/ML) student focused on Software Engineering.  
+
+### ⚒️ Currently working on
+• DSA in C++
+• Full Stack Web Development
+• AI/ML
 
 ### 🔧 Tech Stack
-- Languages: C++, C , JavaScript
-- Frontend: HTML, CSS, React
-- Tools: Git, GitHub, Linux
+• C++
+• Python
+• JavaScript
+• React
+• Node.js
+• Express.js
+• MongoDB
+• SQL
+• Git & GitHub
 
-### 📌 Projects
-- Campus Complaint Management System
-- Food Ordering Website
+### 📌 Featured Projects
+• Campus Complaint Management System
+• Used Car Price Prediction
+• Food Ordering Website
+• Personal Portfolio
+
+### 🎯 Goal
+Become a strong Software Engineer by building real-world projects
+and solving challenging problems.
 
 ### 📫 Connect with me
-- LinkedIn: www.linkedin.com/in/thetechieraj/
-- Email: rajvishwakarma.cse@gmail.com
+• LinkedIn: www.linkedin.com/in/thetechieraj/
+• Email: rajvishwakarma.cse@gmail.com
